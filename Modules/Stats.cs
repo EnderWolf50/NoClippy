@@ -96,17 +96,17 @@ namespace NoClippy.Modules
         {
             ImGui.Columns(2, "EncounterColumns", false);
 
-            if (ImGui.Checkbox("Enable Encounter Stats", ref NoClippy.Config.EnableEncounterStats))
+            if (ImGui.Checkbox(Loc.T("Enable Encounter Stats"), ref NoClippy.Config.EnableEncounterStats))
                 NoClippy.Config.Save();
-            PluginUI.SetItemTooltip("Tracks clips and wasted GCD time while in combat, and logs the total afterwards.");
+            PluginUI.SetItemTooltip(Loc.T("Tracks clips and wasted GCD time while in combat, and logs the total afterwards."));
 
             ImGui.NextColumn();
 
             if (NoClippy.Config.EnableEncounterStats)
             {
-                if (ImGui.Checkbox("Enable Stats Logging", ref NoClippy.Config.EnableEncounterStatsLogging))
+                if (ImGui.Checkbox(Loc.T("Enable Stats Logging"), ref NoClippy.Config.EnableEncounterStatsLogging))
                     NoClippy.Config.Save();
-                PluginUI.SetItemTooltip("Logs individual encounter clips and wasted GCD time.");
+                PluginUI.SetItemTooltip(Loc.T("Logs individual encounter clips and wasted GCD time."));
             }
 
             ImGui.Columns(1);

@@ -5,4 +5,8 @@
         <Nullable>disable</Nullable>
     </PropertyGroup>
 
+    <ItemGroup>
+        <EmbeddedResource Include="Localization\zh-TW.json" />
+    </ItemGroup>
+
 </Project>

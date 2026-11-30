@@ -1,8 +1,8 @@
 ﻿{
   "Author": "UnknownX",
   "Name": "NoClippy",
-  "Punchline": "Reduces the effects of lag on certain aspects of the game, and can show GCD clips",
-  "Description": "Reduces the effects of lag on certain aspects of the game, such as weaving and statuses. Usable as an alternative, or in addition, to XivAlexander.",
+  "Punchline": "降低延遲對遊戲部分面向的影響，並可顯示卡 GCD",
+  "Description": "降低延遲對遊戲部分面向的影響，例如穿插能力技與狀態。可作為 XivAlexander 的替代方案，或與其同時使用。",
   "IconUrl": "",
   "ImageUrls": [
     ""

@@ -20,13 +20,13 @@ namespace NoClippy.Modules
 
         public override void DrawConfig()
         {
-            if (ImGui.Checkbox("Output to Chat Log", ref NoClippy.Config.LogToChat))
+            if (ImGui.Checkbox(Loc.T("Output to Chat Log"), ref NoClippy.Config.LogToChat))
                 NoClippy.Config.Save();
-            PluginUI.SetItemTooltip("Sends logging to the chat log instead.");
+            PluginUI.SetItemTooltip(Loc.T("Sends logging to the chat log instead."));
 
             if (!NoClippy.Config.LogToChat) return;
 
-            if (ImGui.BeginCombo("Log Chat Type", NoClippy.Config.LogChatType.ToString()))
+            if (ImGui.BeginCombo(Loc.T("Log Chat Type"), NoClippy.Config.LogChatType.ToString()))
             {
                 foreach (var chatType in Enum.GetValues<XivChatType>())
                 {
@@ -39,7 +39,7 @@ namespace NoClippy.Modules
                 ImGui.EndCombo();
             }
 
-            PluginUI.SetItemTooltip("Overrides the default Dalamud chat channel.");
+            PluginUI.SetItemTooltip(Loc.T("Overrides the default Dalamud chat channel."));
         }
     }
 }

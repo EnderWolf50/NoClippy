@@ -1,0 +1,99 @@
+id	file	line	state	priority	en	terms	zh	note
+f4a79cc33e	ConfigUI.cs	22	translate	P0	NoClippy Configuration		NoClippy 設定	
+3f464d8fec	ConfigUI.cs	83	internal-id	-	_Donate			
+21c2de853f	ConfigUI.cs	83	translate	P1	Right click to open the donation page.		點擊右鍵開啟贊助頁面。	
+55ed605c94	ConfigUI.cs	84	preserve	-	https://ko-fi.com/unknownx7			
+be24dfebdf	ConfigUI.cs	95	preserve	-	runas			
+95cd5cce61	ConfigUI.cs	101	log	-	Failed to start process!			
+02693e155f	DalamudApi.cs	55	preserve	-	NoClippy			
+48fcfb68f6	DalamudApi.cs	56	preserve	-	[{0}] 			
+c977c7ac3a	DalamudApi.cs	66	log	-	Failed loading DalamudApi!			
+dffe1dcdba	DalamudApi.cs	85	preserve	-	{0}{1}			
+6dfb480422	DalamudApi.cs	87	preserve	-	{0}{1}			
+4cc6152b8e	DalamudApi.cs	91	preserve	-	{0}{1}			
+37e04af3f9	DalamudApi.cs	93	preserve	-	{0}{1}			
+f25ddbbd5a	DalamudApi.cs	95	preserve	-	{0}{1}			
+e350e4e48b	Game.cs	122	preserve	-	40 53 57 48 81 EC ?? ?? ?? ?? 48 8B FA 8B D1			
+f068a7ae4e	Game.cs	123	preserve	-	48 8B C4 48 83 EC 48 48 89 58 08			
+c51db9322d	Game.cs	124	preserve	-	40 55 56 57 41 54 41 55 41 56 41 57 48 8D AC 24			
+29210028b6	Game.cs	125	preserve	-	E8 ?? ?? ?? ?? 40 0A F0 48 8D 5B			
+843579d09b	Game.cs	126	preserve	-	48 89 5C 24 ?? 48 89 74 24 ?? 4C 89 64 24 ?? 55 41 56 41 57 48 8B EC 48 83 EC 70			
+eb68c0d062	Modules/AnimationLock.cs	78	log	-	Recorded new animation lock value of {0} ms for {1}			
+a20ae22261	Modules/AnimationLock.cs	95	log	-	Applying {0} ms animation lock for {1} {2} ({3})			
+a8eee684b3	Modules/AnimationLock.cs	118	log	-	Cast Lock: {0} ms (+{1})			
+246cc0e39f	Modules/AnimationLock.cs	124	translate	P0	Mismatched animation lock offset! This can be caused by another plugin affecting the animation lock.		動作僵直偏移量不符！這可能是因為其他影響動作僵直的插件所導致。	glossary: animation lock=動作僵直
+3ec5a66797	Modules/AnimationLock.cs	133	translate	P0	Unexpected lock of {0} ms, temporary dry run has been enabled. Please disable any other programs or plugins that may be affecting the animation lock.		偵測到非預期的 {0} ms 僵直，已暫時啟用模擬執行。請停用任何其他可能影響動作僵直的程式或插件。	glossary: animation lock=動作僵直; glossary: dry run=模擬執行
+358aee90d4	Modules/AnimationLock.cs	155	log	-	RTT ({0} ms) was lower than {1} ms, no adjustments were made			
+91f3d4377c	Modules/AnimationLock.cs	181	log	-	[DRY] 			
+1323432d48	Modules/AnimationLock.cs	182	log	-	Action: {0} 			
+63e0ff9c58	Modules/AnimationLock.cs	183	log	-	({0} > {1} ms)			
+34d1789f27	Modules/AnimationLock.cs	183	log	-	({0} ms)			
+22e5f5c540	Modules/AnimationLock.cs	184	log	-	 || RTT: {0} (+{1:P0}) ms			
+070d7d2234	Modules/AnimationLock.cs	187	log	-	 [Alexander: {0} ms]			
+18bdb06a13	Modules/AnimationLock.cs	190	log	-	 || Lock: {0} > {1} ({2:+0;-#}) ms			
+4fb59fd9a6	Modules/AnimationLock.cs	192	log	-	 || Packets: {0}			
+4d4f923af5	Modules/AnimationLock.cs	196	translate	P0	Error in AnimationLock Module		AnimationLock 模組發生錯誤	
+2d4c9ae047	Modules/AnimationLock.cs	224	translate	P1	Enable Animation Lock Reduction		啟用動作僵直縮減	glossary: animation lock=動作僵直
+23bddee89b	Modules/AnimationLock.cs	226	translate	P1	Modifies the way the game handles animation lock,	!the Game=遊戲開始#Action:8961:0	修改遊戲處理動作僵直的方式，	glossary: animation lock=動作僵直
+a28333d002	Modules/AnimationLock.cs	227	translate	P1	\ncausing it to simulate 10 ms ping.		\n使其模擬 10 ms 的 Ping。	glossary: ping=Ping
+c4326aa7c9	Modules/AnimationLock.cs	231	internal-id	-	AnimlockColumns			
+515b7fe102	Modules/AnimationLock.cs	233	translate	P1	Enable Logging	!Logging=採伐#Addon:4842:0	啟用記錄	
+e7636b603c	Modules/AnimationLock.cs	239	translate	P1	Dry Run		模擬執行	glossary: dry run=模擬執行
+527a336684	Modules/AnimationLock.cs	245	translate	P1	The plugin will still log and perform calculations, but no in-game values will be overwritten.		插件仍會進行記錄與計算，但不會覆寫任何遊戲內的數值。	
+fef0a317e4	Modules/AnimationLock.cs	250	translate	P1	Reduced a total time of {0:d\\:hh\\:mm\\:ss} from {1} actions	Actions=技能#Addon:4997:0	已從 {1} 次技能累計縮減總時間 {0:d\\:hh\\:mm\\:ss}	
+9675375356	Modules/Logging.cs	23	translate	P1	Output to Chat Log	!Chat Log=聊天參加#Addon:12281:0	輸出至訊息視窗	glossary: Chat Log=訊息視窗
+ad642c1f8c	Modules/Logging.cs	25	translate	P1	Sends logging to the chat log instead.	!Chat Log=聊天參加#Addon:12281:0	改為將記錄傳送至訊息視窗。	glossary: Chat Log=訊息視窗
+92248a0f68	Modules/Logging.cs	29	translate	P1	Log Chat Type	Chat=聊天#Addon:1212:0	記錄聊天類型	
+2b10d8ecf4	Modules/Logging.cs	42	translate	P1	Overrides the default Dalamud chat channel.	Chat=聊天#Addon:1212:0	覆寫預設的 Dalamud 聊天頻道。	
+a228299b69	Modules/Modules.cs	31	log	-	Loaded module: {0}			
+c4bd5d6bc1	Modules/Modules.cs	35	log	-	Failed loading module: {0}\n{1}			
+a079626cf8	Modules/Modules.cs	60	log	-	Enabled module: {0}			
+39a08f2430	Modules/Modules.cs	65	log	-	Disabled module: {0}			
+3e811cc7ec	Modules/Stats.cs	43	preserve	-	{0:00}:{1:00}			
+8f4759ba2e	Modules/Stats.cs	44	log	-	[{0}] Encounter stats: {1:0.00} seconds of clipping, {2:0.00} seconds of wasted GCD.			
+c90d5be12a	Modules/Stats.cs	57	log	-	GCD Clip: {0} ms			
+3aac612754	Modules/Stats.cs	74	log	-	Wasted GCD: {0} ms			
+7dbeb70686	Modules/Stats.cs	97	internal-id	-	EncounterColumns			
+2f1697ebe7	Modules/Stats.cs	99	translate	P1	Enable Encounter Stats		啟用戰鬥統計	glossary: encounter=戰鬥
+a294d7b543	Modules/Stats.cs	101	translate	P1	Tracks clips and wasted GCD time while in combat, and logs the total afterwards.		追蹤戰鬥中的卡 GCD 與浪費的 GCD 時間，並在戰後記錄總計。	glossary: clip=卡 GCD; glossary: GCD=GCD
+7d0adc8dbf	Modules/Stats.cs	107	translate	P1	Enable Stats Logging	!Logging=採伐#Addon:4842:0	啟用統計記錄	
+0b299b9a0b	Modules/Stats.cs	109	translate	P1	Logs individual encounter clips and wasted GCD time.	!Logs=筆記#MainCommand:38:5;!Logs=手冊管理#MainCommandCategory:3:1	記錄戰鬥中個別的卡 GCD 與浪費的 GCD 時間。	glossary: encounter=戰鬥; glossary: clip=卡 GCD; glossary: GCD=GCD
+8b6b9da033	Modules/StatusPrediction.cs	418	translate	P1	Sorry! Temporarily disabled for Dawntrail.	!Dawntrail=黃金之章#Addon:8175:0;Dawntrail=黃金遺產#Quest:70495:0	抱歉！在黃金遺產中暫時停用。	
+394590a4c6	Modules/StatusPrediction.cs	419	translate	P1	!!!!!USE AT OWN RISK!!!!!		!!!!!使用風險自負!!!!!	
+a42c45af6b	Modules/StatusPrediction.cs	420	translate	P1	Experimental prediction settings.		實驗性預測設定。	
+1921f09d0d	Modules/StatusPrediction.cs	424	translate	P1	This is a very early attempt at fixing a major problem with status effects and certain skills.	Status=狀態#Addon:2570:0	這是一項非常早期的嘗試，旨在修正狀態效果與特定技能的重大問題。	
+00a323a3aa	Modules/StatusPrediction.cs	425	translate	P1	\nThe server should decline invalid attempts, but these settings could cause more invalid packets than usual.		\n伺服器應會拒絕無效的嘗試，但這些設定可能會導致比平時更多的無效封包。	
+f9e6b0176d	Modules/StatusPrediction.cs	427	internal-id	-	Columns			
+c54588fc04	Modules/StatusPrediction.cs	429	translate	P1	Predict Statuses	Status=狀態#Addon:2570:0	預測狀態	
+dd3eb19f9d	Modules/StatusPrediction.cs	431	translate	P1	Removes the effects of lag on certain statuses.	Status=狀態#Addon:2570:0	消除延遲對特定狀態的影響。	
+4fa0012067	Modules/StatusPrediction.cs	432	translate	P1	\nCurrently supported:\nSwiftcast\nTriplecast\nAcceleration\nKassatsu\nEukrasia	Swiftcast=即刻詠唱#Action:7561:0;Triplecast=三連詠唱#Action:7421:0;!Acceleration=加速力#Addon:9379:0;Acceleration=促進#Action:7518:0;Kassatsu=活殺自在#Action:2264:0;Eukrasia=均衡#Action:24290:0	\n目前支援：\n即刻詠唱\n三連詠唱\n促進\n活殺自在\n均衡	
+bc510a2191	Modules/StatusPrediction.cs	436	translate	P1	Predict Mudras	Mudra=結印#Status:496:0	預測結印	
+fbcb859c22	Modules/StatusPrediction.cs	438	translate	P1	Removes the effects of lag on using Mudras and Ninjutsu.	Mudra=結印#Status:496:0;Ninjutsu=忍術#Action:2260:0	消除延遲對使用結印與忍術的影響。	
+5591848fed	Modules/StatusPrediction.cs	442	translate	P1	Predict Dualcast	Dualcast=連續魔法#Status:1249:0	預測連續魔法	
+eb60a2f95e	Modules/StatusPrediction.cs	444	translate	P1	Mostly removes the effects of lag on dualcast.	Dualcast=連續魔法#Status:1249:0	大致消除延遲對連續魔法的影響。	
+8f7eeda45b	Modules/StatusPrediction.cs	445	translate	P1	\nWarning: Can easily desync with extremely high lag and slidecasting too early.		\n警告：在延遲極高且過早滑步詠唱時容易發生不同步。	glossary: slidecasting=滑步詠唱; glossary: desync=不同步
+f7620094b1	NoClippy.cs	34	translate	P0	Failed to load!		載入失敗！	
+1d62c9c24b	NoClippy.cs	39	preserve	-	/noclippy			
+361dd846ad	NoClippy.cs	40	hardcoded	P0	/noclippy [on|off|toggle|dry|help] - Toggles the config window if no option is specified.		/noclippy [on|off|toggle|dry|help] - 未指定選項時切換設定視窗。	
+104b9ff905	NoClippy.cs	45	preserve	-	on			
+41036a9ce3	NoClippy.cs	46	preserve	-	toggle			
+ca876b9ec2	NoClippy.cs	47	preserve	-	t			
+260c7b5802	NoClippy.cs	50	translate	P0	Enabled animation lock compensation!		已啟用動作僵直補償！	glossary: animation lock=動作僵直
+e011d0f414	NoClippy.cs	52	preserve	-	off			
+baf21a2fe7	NoClippy.cs	53	preserve	-	toggle			
+d778c44bf7	NoClippy.cs	54	preserve	-	t			
+5bd9d6da9b	NoClippy.cs	57	translate	P0	Disabled animation lock compensation!		已停用動作僵直補償！	glossary: animation lock=動作僵直
+7989b34507	NoClippy.cs	59	preserve	-	dry			
+6f35d60925	NoClippy.cs	60	preserve	-	d			
+86f404b1d6	NoClippy.cs	61	translate	P0	Dry run is now {0}.		模擬執行現已{0}。	glossary: dry run=模擬執行
+ffcff26d91	NoClippy.cs	61	translate	P0	enabled		啟用	
+b11c4e61f2	NoClippy.cs	61	translate	P0	disabled		停用	
+573f470ab1	NoClippy.cs	64	preserve	-				
+3335911c2b	NoClippy.cs	68	translate	P0	Invalid usage: Command must be "/noclippy <option>".	Command=項目#Addon:1783:0;Command=指令#Addon:4965:0	無效的用法：指令必須為 "/noclippy <option>"。	
+a4cc3e3a95	NoClippy.cs	69	translate	P0	\non / off / toggle - Enables or disables animation lock compensation.		\non / off / toggle - 啟用或停用動作僵直補償。	glossary: animation lock=動作僵直
+05c959c779	NoClippy.cs	70	translate	P0	\ndry - Toggles dry run (will not override the animation lock).		\ndry - 切換模擬執行（不會覆寫動作僵直）。	glossary: dry run=模擬執行; glossary: animation lock=動作僵直
+494179bb70	NoClippy.cs	75	preserve	-	[NoClippy] {0}			
+b2c95d1a70	NoClippy.cs	76	preserve	-	[NoClippy] {0}			
+f50d5207e7	NoClippy.cs	86	preserve	-	[NoClippy] {0}			
+d4fa1c94d3	NoClippy.json	4	hardcoded	P0	Reduces the effects of lag on certain aspects of the game, and can show GCD clips	!the Game=遊戲開始#Action:8961:0	降低延遲對遊戲部分面向的影響，並可顯示卡 GCD	glossary: GCD=GCD; glossary: clip=卡 GCD
+bcc876f050	NoClippy.json	5	hardcoded	P0	Reduces the effects of lag on certain aspects of the game, such as weaving and statuses. Usable as an alternative, or in addition, to XivAlexander.	!the Game=遊戲開始#Action:8961:0;Status=狀態#Addon:2570:0	降低延遲對遊戲部分面向的影響，例如穿插能力技與狀態。可作為 XivAlexander 的替代方案，或與其同時使用。	glossary: weaving=穿插能力技

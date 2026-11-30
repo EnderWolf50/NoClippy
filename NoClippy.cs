@@ -14,6 +14,7 @@ namespace NoClippy
         {
             Plugin = this;
             DalamudApi.Initialize(this, pluginInterface);
+            Loc.Init(pluginInterface);
 
             Config = (Configuration)DalamudApi.PluginInterface.GetPluginConfig() ?? new();
             Config.Initialize();
@@ -30,13 +31,13 @@ namespace NoClippy
             }
             catch (Exception e)
             {
-                PrintError("Failed to load!");
+                PrintError(Loc.T("Failed to load!"));
                 DalamudApi.LogError(e.ToString());
             }
         }
 
         [Command("/noclippy")]
-        [HelpMessage("/noclippy [on|off|toggle|dry|help] - Toggles the config window if no option is specified.")]
+        [HelpMessage("/noclippy [on|off|toggle|dry|help] - 未指定選項時切換設定視窗。")]
         private void OnNoClippy(string command, string argument)
         {
             switch (argument)
@@ -46,27 +47,27 @@ namespace NoClippy
                 case "t" when !Config.EnableAnimLockComp:
                     Config.EnableAnimLockComp = true;
                     Config.Save();
-                    PrintEcho("Enabled animation lock compensation!");
+                    PrintEcho(Loc.T("Enabled animation lock compensation!"));
                     break;
                 case "off":
                 case "toggle" when Config.EnableAnimLockComp:
                 case "t" when Config.EnableAnimLockComp:
                     Config.EnableAnimLockComp = false;
                     Config.Save();
-                    PrintEcho("Disabled animation lock compensation!");
+                    PrintEcho(Loc.T("Disabled animation lock compensation!"));
                     break;
                 case "dry":
                 case "d":
-                    PrintEcho($"Dry run is now {((Config.EnableDryRun = !Config.EnableDryRun) ? "enabled" : "disabled")}.");
+                    PrintEcho(Loc.F("Dry run is now {0}.", (Config.EnableDryRun = !Config.EnableDryRun) ? Loc.T("enabled") : Loc.T("disabled")));
                     Config.Save();
                     break;
                 case "":
                     ConfigUI.ToggleVisible();
                     break;
                 default:
-                    PrintEcho("Invalid usage: Command must be \"/noclippy <option>\"." +
-                        "\non / off / toggle - Enables or disables animation lock compensation." +
-                        "\ndry - Toggles dry run (will not override the animation lock).");
+                    PrintEcho(Loc.T("Invalid usage: Command must be \"/noclippy <option>\".") +
+                        Loc.T("\non / off / toggle - Enables or disables animation lock compensation.") +
+                        Loc.T("\ndry - Toggles dry run (will not override the animation lock)."));
                     break;
             }
         }
@@ -114,6 +115,7 @@ namespace NoClippy
             Modules.Modules.Dispose();
             Game.Dispose();
 
+            Loc.Dispose();
             DalamudApi.Dispose();
         }
 

@@ -121,7 +121,7 @@ namespace NoClippy.Modules
 
                 if (newLock != *(float*)(effectHeader + 0x10))
                 {
-                    PrintError("Mismatched animation lock offset! This can be caused by another plugin affecting the animation lock.");
+                    PrintError(Loc.T("Mismatched animation lock offset! This can be caused by another plugin affecting the animation lock."));
                     return;
                 }
 
@@ -130,7 +130,7 @@ namespace NoClippy.Modules
                 if (!enableAnticheat && isUsingAlexander)
                 {
                     enableAnticheat = true;
-                    PrintError($"Unexpected lock of {F2MS(newLock)} ms, temporary dry run has been enabled. Please disable any other programs or plugins that may be affecting the animation lock.");
+                    PrintError(Loc.F("Unexpected lock of {0} ms, temporary dry run has been enabled. Please disable any other programs or plugins that may be affecting the animation lock.", F2MS(newLock)));
                 }
 
                 var sequence = *(ushort*)(effectHeader + 0x18); // This is 0 for some special actions
@@ -193,7 +193,7 @@ namespace NoClippy.Modules
 
                 PrintLog(sb.ToString());
             }
-            catch { PrintError("Error in AnimationLock Module"); }
+            catch { PrintError(Loc.T("Error in AnimationLock Module")); }
         }
 
         private void NetworkMessage(NetworkMessageDirection direction)
@@ -221,33 +221,33 @@ namespace NoClippy.Modules
 
         public override void DrawConfig()
         {
-            if (ImGui.Checkbox("Enable Animation Lock Reduction", ref Config.EnableAnimLockComp))
+            if (ImGui.Checkbox(Loc.T("Enable Animation Lock Reduction"), ref Config.EnableAnimLockComp))
                 Config.Save();
-            PluginUI.SetItemTooltip("Modifies the way the game handles animation lock," +
-                "\ncausing it to simulate 10 ms ping.");
+            PluginUI.SetItemTooltip(Loc.T("Modifies the way the game handles animation lock,") +
+                Loc.T("\ncausing it to simulate 10 ms ping."));
 
             if (Config.EnableAnimLockComp)
             {
                 ImGui.Columns(2, "AnimlockColumns", false);
 
-                if (ImGui.Checkbox("Enable Logging", ref Config.EnableLogging))
+                if (ImGui.Checkbox(Loc.T("Enable Logging"), ref Config.EnableLogging))
                     Config.Save();
 
                 ImGui.NextColumn();
 
                 var _ = IsDryRunEnabled;
-                if (ImGui.Checkbox("Dry Run", ref _))
+                if (ImGui.Checkbox(Loc.T("Dry Run"), ref _))
                 {
                     Config.EnableDryRun = _;
                     enableAnticheat = false;
                     Config.Save();
                 }
-                PluginUI.SetItemTooltip("The plugin will still log and perform calculations, but no in-game values will be overwritten.");
+                PluginUI.SetItemTooltip(Loc.T("The plugin will still log and perform calculations, but no in-game values will be overwritten."));
             }
 
             ImGui.Columns(1);
 
-            ImGui.TextUnformatted($"Reduced a total time of {TimeSpan.FromSeconds(Config.TotalAnimationLockReduction):d\\:hh\\:mm\\:ss} from {Config.TotalActionsReduced} actions");
+            ImGui.TextUnformatted(Loc.F("Reduced a total time of {0:d\\:hh\\:mm\\:ss} from {1} actions", TimeSpan.FromSeconds(Config.TotalAnimationLockReduction), Config.TotalActionsReduced));
         }
 
         public override void Enable()
