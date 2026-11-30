@@ -21,7 +21,7 @@ c51db9322d	Game.cs	124	preserve	-	40 55 56 57 41 54 41 55 41 56 41 57 48 8D AC 2
 eb68c0d062	Modules/AnimationLock.cs	78	log	-	Recorded new animation lock value of {0} ms for {1}			
 a20ae22261	Modules/AnimationLock.cs	95	log	-	Applying {0} ms animation lock for {1} {2} ({3})			
 a8eee684b3	Modules/AnimationLock.cs	118	log	-	Cast Lock: {0} ms (+{1})			
-246cc0e39f	Modules/AnimationLock.cs	124	translate	P0	Mismatched animation lock offset! This can be caused by another plugin affecting the animation lock.	animation lock=動作僵直#glossary	動作僵直偏移量不符！這可能是因為其他影響動作僵直的插件所導致。	glossary: animation lock=動作僵直
+246cc0e39f	Modules/AnimationLock.cs	124	translate	P0	Mismatched animation lock offset! This can be caused by another plugin affecting the animation lock.	animation lock=動作僵直#glossary;plugin=插件#glossary	動作僵直偏移量不符！這可能是因為其他影響動作僵直的插件所導致。	glossary: animation lock=動作僵直
 3ec5a66797	Modules/AnimationLock.cs	133	translate	P0	Unexpected lock of {0} ms, temporary dry run has been enabled. Please disable any other programs or plugins that may be affecting the animation lock.	dry run=模擬執行#glossary;animation lock=動作僵直#glossary	偵測到非預期的 {0} ms 僵直，已暫時啟用模擬執行。請停用任何其他可能影響動作僵直的程式或插件。	glossary: animation lock=動作僵直; glossary: dry run=模擬執行
 358aee90d4	Modules/AnimationLock.cs	155	log	-	RTT ({0} ms) was lower than {1} ms, no adjustments were made			
 91f3d4377c	Modules/AnimationLock.cs	181	log	-	[DRY] 			
@@ -39,7 +39,7 @@ a28333d002	Modules/AnimationLock.cs	227	translate	P1	\ncausing it to simulate 10
 c4326aa7c9	Modules/AnimationLock.cs	231	internal-id	-	AnimlockColumns			
 515b7fe102	Modules/AnimationLock.cs	233	translate	P1	Enable Logging	!Logging=採伐#Addon:4842:0	啟用記錄	
 e7636b603c	Modules/AnimationLock.cs	239	translate	P1	Dry Run	dry run=模擬執行#glossary	模擬執行	glossary: dry run=模擬執行
-527a336684	Modules/AnimationLock.cs	245	translate	P1	The plugin will still log and perform calculations, but no in-game values will be overwritten.		插件仍會進行記錄與計算，但不會覆寫任何遊戲內的數值。	
+527a336684	Modules/AnimationLock.cs	245	translate	P1	The plugin will still log and perform calculations, but no in-game values will be overwritten.	plugin=插件#glossary	插件仍會進行記錄與計算，但不會覆寫任何遊戲內的數值。	
 fef0a317e4	Modules/AnimationLock.cs	250	translate	P1	Reduced a total time of {0:d\\:hh\\:mm\\:ss} from {1} actions	Actions=技能#Addon:4997:0	已從 {1} 次技能累計縮減總時間 {0:d\\:hh\\:mm\\:ss}	
 9675375356	Modules/Logging.cs	23	translate	P1	Output to Chat Log	!Chat Log=聊天參加#Addon:12281:0	輸出至訊息視窗	glossary: Chat Log=訊息視窗
 ad642c1f8c	Modules/Logging.cs	25	translate	P1	Sends logging to the chat log instead.	!Chat Log=聊天參加#Addon:12281:0	改為將記錄傳送至訊息視窗。	glossary: Chat Log=訊息視窗
