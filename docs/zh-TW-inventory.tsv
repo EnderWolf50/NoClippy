@@ -44,7 +44,7 @@ fef0a317e4	Modules/AnimationLock.cs	250	translate	P1	Reduced a total time of {0:
 9675375356	Modules/Logging.cs	23	translate	P1	Output to Chat Log	!Chat Log=聊天參加#Addon:12281:0	輸出至訊息視窗	glossary: Chat Log=訊息視窗
 ad642c1f8c	Modules/Logging.cs	25	translate	P1	Sends logging to the chat log instead.	!Chat Log=聊天參加#Addon:12281:0	改為將記錄傳送至訊息視窗。	glossary: Chat Log=訊息視窗
 92248a0f68	Modules/Logging.cs	29	translate	P1	Log Chat Type	Chat=聊天#Addon:1212:0	記錄聊天類型	
-2b10d8ecf4	Modules/Logging.cs	42	translate	P1	Overrides the default Dalamud chat channel.	Chat=聊天#Addon:1212:0	覆寫預設的 Dalamud 聊天頻道。	
+2b10d8ecf4	Modules/Logging.cs	42	translate	P1	Overrides the default Dalamud chat channel.	Chat=聊天#Addon:1212:0;Dalamud=Dalamud#glossary	覆寫預設的 Dalamud 聊天頻道。	
 a228299b69	Modules/Modules.cs	31	log	-	Loaded module: {0}			
 c4bd5d6bc1	Modules/Modules.cs	35	log	-	Failed loading module: {0}\n{1}			
 a079626cf8	Modules/Modules.cs	60	log	-	Enabled module: {0}			
