@@ -12,6 +12,7 @@
 
 - Traditional Chinese (Taiwan) interface localization: added `Loc.cs`, embedded `Localization/zh-TW.json` (42 catalog entries) in `NoClippy.csproj`, recorded the string audit in `docs/zh-TW-inventory.tsv`, and wrapped player-facing UI/chat/error strings in `NoClippy.cs`, `ConfigUI.cs`, `Modules/AnimationLock.cs`, `Modules/Logging.cs`, `Modules/Stats.cs`, and `Modules/StatusPrediction.cs` with `Loc.T`/`Loc.F` (active only when Dalamud's `UiLanguage == "tw"`, falling back to English otherwise). Hard-coded the three strings the catalog cannot reach: the `[HelpMessage]` attribute argument in `NoClippy.cs` and `Punchline`/`Description` in `NoClippy.json`.
 - Traditional Chinese, gap round: the `/noclippy` `[HelpMessage]` is English again (the pilot had hard-coded the Chinese, which an English Dalamud also showed) and `DalamudApi.cs` passes it through `Loc.T` when it registers the command; `Loc.Init` now runs before `DalamudApi.Initialize` so the catalog is ready then. The Log Chat Type combo in `Modules/Logging.cs` maps each `XivChatType` to a `Loc.T` literal (the enum name, as before, is the English text; IDs stay stable with `###<type>`), with channel names from the Taiwan chat log filter rows.
+- Traditional Chinese, review fixes: the Log Chat Type selectables in `Modules/Logging.cs` have upstream's IDs again (the enum name, no `###<type>` suffix); `ChatTypeName` returns `Loc.Label`, so the English is unchanged and under `tw` the ID stays the enum name.
 
 ## Build and package
 
@@ -47,6 +48,7 @@ Pending in the Taiwan client:
 - Animation lock reduction applies while weaving, and the configuration window's total reduced time rises.
 - Encounter stats log clips and wasted GCD time after combat, which exercises the hard-coded `ActionManager` offsets in `Structures/ActionManager.cs`.
 - With Dalamud language set to `tw`, open `/noclippy` and verify the configuration window (labels, tooltips, status summary) and `/noclippy` chat output (`on`, `off`, `dry`, `help`) display in Traditional Chinese; then switch Dalamud to English and verify the config window and chat output revert to English.
+- Log Chat Type combo after the review fixes: in English it lists the enum names exactly as upstream; under `tw` the translated names, and picking one still saves that channel.
 
 ## Rebase policy
 
