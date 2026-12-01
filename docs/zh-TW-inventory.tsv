@@ -21,8 +21,8 @@ c51db9322d	Game.cs	124	preserve	-	40 55 56 57 41 54 41 55 41 56 41 57 48 8D AC 2
 eb68c0d062	Modules/AnimationLock.cs	78	log	-	Recorded new animation lock value of {0} ms for {1}			
 a20ae22261	Modules/AnimationLock.cs	95	log	-	Applying {0} ms animation lock for {1} {2} ({3})			
 a8eee684b3	Modules/AnimationLock.cs	118	log	-	Cast Lock: {0} ms (+{1})			
-246cc0e39f	Modules/AnimationLock.cs	124	translate	P0	Mismatched animation lock offset! This can be caused by another plugin affecting the animation lock.	animation lock=動作僵直#glossary;plugin=插件#glossary	動作僵直偏移量不符！這可能是因為其他影響動作僵直的插件所導致。	glossary: animation lock=動作僵直
-3ec5a66797	Modules/AnimationLock.cs	133	translate	P0	Unexpected lock of {0} ms, temporary dry run has been enabled. Please disable any other programs or plugins that may be affecting the animation lock.	dry run=模擬執行#glossary;animation lock=動作僵直#glossary	偵測到非預期的 {0} ms 僵直，已暫時啟用模擬執行。請停用任何其他可能影響動作僵直的程式或插件。	glossary: animation lock=動作僵直; glossary: dry run=模擬執行
+246cc0e39f	Modules/AnimationLock.cs	124	translate	P0	Mismatched animation lock offset! This can be caused by another plugin affecting the animation lock.	animation lock=硬直#glossary;plugin=插件#glossary	硬直偏移量不符！這可能是因為其他影響硬直的插件所導致。	glossary: animation lock=硬直
+3ec5a66797	Modules/AnimationLock.cs	133	translate	P0	Unexpected lock of {0} ms, temporary dry run has been enabled. Please disable any other programs or plugins that may be affecting the animation lock.	dry run=模擬執行#glossary;animation lock=硬直#glossary	偵測到非預期的 {0} ms 僵直，已暫時啟用模擬執行。請停用任何其他可能影響硬直的程式或插件。	glossary: animation lock=硬直; glossary: dry run=模擬執行
 358aee90d4	Modules/AnimationLock.cs	155	log	-	RTT ({0} ms) was lower than {1} ms, no adjustments were made			
 91f3d4377c	Modules/AnimationLock.cs	181	log	-	[DRY] 			
 1323432d48	Modules/AnimationLock.cs	182	log	-	Action: {0} 			
@@ -33,8 +33,8 @@ a8eee684b3	Modules/AnimationLock.cs	118	log	-	Cast Lock: {0} ms (+{1})
 18bdb06a13	Modules/AnimationLock.cs	190	log	-	 || Lock: {0} > {1} ({2:+0;-#}) ms			
 4fb59fd9a6	Modules/AnimationLock.cs	192	log	-	 || Packets: {0}			
 4d4f923af5	Modules/AnimationLock.cs	196	translate	P0	Error in AnimationLock Module		AnimationLock 模組發生錯誤	
-2d4c9ae047	Modules/AnimationLock.cs	224	translate	P1	Enable Animation Lock Reduction	animation lock=動作僵直#glossary	啟用動作僵直縮減	glossary: animation lock=動作僵直
-23bddee89b	Modules/AnimationLock.cs	226	translate	P1	Modifies the way the game handles animation lock,	!the Game=遊戲開始#Action:8961:0;animation lock=動作僵直#glossary	修改遊戲處理動作僵直的方式，	glossary: animation lock=動作僵直
+2d4c9ae047	Modules/AnimationLock.cs	224	translate	P1	Enable Animation Lock Reduction	animation lock=硬直#glossary	啟用硬直縮減	glossary: animation lock=硬直
+23bddee89b	Modules/AnimationLock.cs	226	translate	P1	Modifies the way the game handles animation lock,	!the Game=遊戲開始#Action:8961:0;animation lock=硬直#glossary	修改遊戲處理硬直的方式，	glossary: animation lock=硬直
 a28333d002	Modules/AnimationLock.cs	227	translate	P1	\ncausing it to simulate 10 ms ping.	ping=Ping#glossary	\n使其模擬 10 ms 的 Ping。	glossary: ping=Ping
 c4326aa7c9	Modules/AnimationLock.cs	231	internal-id	-	AnimlockColumns			
 515b7fe102	Modules/AnimationLock.cs	233	translate	P1	Enable Logging	!Logging=採伐#Addon:4842:0	啟用記錄	
@@ -119,11 +119,11 @@ f7620094b1	NoClippy.cs	34	translate	P0	Failed to load!		載入失敗！
 104b9ff905	NoClippy.cs	45	preserve	-	on			
 41036a9ce3	NoClippy.cs	46	preserve	-	toggle			
 ca876b9ec2	NoClippy.cs	47	preserve	-	t			
-260c7b5802	NoClippy.cs	50	translate	P0	Enabled animation lock compensation!	animation lock=動作僵直#glossary	已啟用動作僵直補償！	glossary: animation lock=動作僵直
+260c7b5802	NoClippy.cs	50	translate	P0	Enabled animation lock compensation!	animation lock=硬直#glossary	已啟用硬直補償！	glossary: animation lock=硬直
 e011d0f414	NoClippy.cs	52	preserve	-	off			
 baf21a2fe7	NoClippy.cs	53	preserve	-	toggle			
 d778c44bf7	NoClippy.cs	54	preserve	-	t			
-5bd9d6da9b	NoClippy.cs	57	translate	P0	Disabled animation lock compensation!	animation lock=動作僵直#glossary	已停用動作僵直補償！	glossary: animation lock=動作僵直
+5bd9d6da9b	NoClippy.cs	57	translate	P0	Disabled animation lock compensation!	animation lock=硬直#glossary	已停用硬直補償！	glossary: animation lock=硬直
 7989b34507	NoClippy.cs	59	preserve	-	dry			
 6f35d60925	NoClippy.cs	60	preserve	-	d			
 86f404b1d6	NoClippy.cs	61	translate	P0	Dry run is now {0}.	dry run=模擬執行#glossary	模擬執行現已{0}。	glossary: dry run=模擬執行
@@ -131,8 +131,8 @@ ffcff26d91	NoClippy.cs	61	translate	P0	enabled		啟用
 b11c4e61f2	NoClippy.cs	61	translate	P0	disabled		停用	
 573f470ab1	NoClippy.cs	64	preserve	-				
 3335911c2b	NoClippy.cs	68	translate	P0	"Invalid usage: Command must be ""/noclippy <option>""."	Command=項目#Addon:1783:0;Command=指令#Addon:4965:0	"無效的用法：指令必須為 ""/noclippy <option>""。"	
-a4cc3e3a95	NoClippy.cs	69	translate	P0	\non / off / toggle - Enables or disables animation lock compensation.	animation lock=動作僵直#glossary	\non / off / toggle - 啟用或停用動作僵直補償。	glossary: animation lock=動作僵直
-05c959c779	NoClippy.cs	70	translate	P0	\ndry - Toggles dry run (will not override the animation lock).	dry run=模擬執行#glossary;animation lock=動作僵直#glossary	\ndry - 切換模擬執行（不會覆寫動作僵直）。	glossary: dry run=模擬執行; glossary: animation lock=動作僵直
+a4cc3e3a95	NoClippy.cs	69	translate	P0	\non / off / toggle - Enables or disables animation lock compensation.	animation lock=硬直#glossary	\non / off / toggle - 啟用或停用硬直補償。	glossary: animation lock=硬直
+05c959c779	NoClippy.cs	70	translate	P0	\ndry - Toggles dry run (will not override the animation lock).	dry run=模擬執行#glossary;animation lock=硬直#glossary	\ndry - 切換模擬執行（不會覆寫硬直）。	glossary: dry run=模擬執行; glossary: animation lock=硬直
 494179bb70	NoClippy.cs	75	preserve	-	[NoClippy] {0}			
 b2c95d1a70	NoClippy.cs	76	preserve	-	[NoClippy] {0}			
 f50d5207e7	NoClippy.cs	86	preserve	-	[NoClippy] {0}			
