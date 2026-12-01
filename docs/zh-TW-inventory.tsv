@@ -44,7 +44,49 @@ fef0a317e4	Modules/AnimationLock.cs	250	translate	P1	Reduced a total time of {0:
 9675375356	Modules/Logging.cs	23	translate	P1	Output to Chat Log	!Chat Log=聊天參加#Addon:12281:0	輸出至訊息視窗	glossary: Chat Log=訊息視窗
 ad642c1f8c	Modules/Logging.cs	25	translate	P1	Sends logging to the chat log instead.	!Chat Log=聊天參加#Addon:12281:0	改為將記錄傳送至訊息視窗。	glossary: Chat Log=訊息視窗
 92248a0f68	Modules/Logging.cs	29	translate	P1	Log Chat Type	Chat=聊天#Addon:1212:0	記錄聊天類型	
+9a765ea8f4	Modules/Logging.cs	33	internal-id	-				
 2b10d8ecf4	Modules/Logging.cs	42	translate	P1	Overrides the default Dalamud chat channel.	Chat=聊天#Addon:1212:0;Dalamud=Dalamud#glossary	覆寫預設的 Dalamud 聊天頻道。	
+e0c422330a	Modules/Logging.cs	48	translate	P1	None		無	XivChatType display name
+8b7ff0b4aa	Modules/Logging.cs	49	translate	P1	Debug		除錯	XivChatType display name
+6a97e33841	Modules/Logging.cs	50	translate	P1	Urgent	Urgent=緊急#Addon:2251:0	緊急	XivChatType display name
+77f66a5542	Modules/Logging.cs	51	translate	P1	Notice		通知	XivChatType display name
+6e3c9e6ef9	Modules/Logging.cs	52	translate	P1	Say	Say=說話#Addon:1907:0	說話	XivChatType display name
+0ef7705f4c	Modules/Logging.cs	53	translate	P1	Shout	Shout=喊話#Addon:1908:0	喊話	XivChatType display name
+5e0abeda32	Modules/Logging.cs	54	translate	P1	TellOutgoing	Tell=悄悄話#Addon:1909:0	發送的悄悄話	XivChatType display name
+3dc06589c2	Modules/Logging.cs	55	translate	P1	TellIncoming	Tell=悄悄話#Addon:1909:0	收到的悄悄話	XivChatType display name
+27cebaaa1e	Modules/Logging.cs	56	translate	P1	Party	Party=小隊#Addon:1910:0	小隊	XivChatType display name
+c068f84b4f	Modules/Logging.cs	57	translate	P1	Alliance	Alliance=團隊#Addon:1932:0	團隊	XivChatType display name
+01f72e505c	Modules/Logging.cs	58	translate	P1	Ls1	Linkshell [1]=通訊貝1#Addon:4500:0	通訊貝1	XivChatType display name
+d6ea82b08b	Modules/Logging.cs	59	translate	P1	Ls2	Linkshell [2]=通訊貝2#Addon:4501:0	通訊貝2	XivChatType display name
+976c3e2d0a	Modules/Logging.cs	60	translate	P1	Ls3	Linkshell [3]=通訊貝3#Addon:4502:0	通訊貝3	XivChatType display name
+f4be394ab1	Modules/Logging.cs	61	translate	P1	Ls4	Linkshell [4]=通訊貝4#Addon:4503:0	通訊貝4	XivChatType display name
+e7eb1e778b	Modules/Logging.cs	62	translate	P1	Ls5	Linkshell [5]=通訊貝5#Addon:4504:0	通訊貝5	XivChatType display name
+6c308deb04	Modules/Logging.cs	63	translate	P1	Ls6	Linkshell [6]=通訊貝6#Addon:4505:0	通訊貝6	XivChatType display name
+225ef27368	Modules/Logging.cs	64	translate	P1	Ls7	Linkshell [7]=通訊貝7#Addon:4506:0	通訊貝7	XivChatType display name
+93a7cc379f	Modules/Logging.cs	65	translate	P1	Ls8	Linkshell [8]=通訊貝8#Addon:4507:0	通訊貝8	XivChatType display name
+3d4381bc8f	Modules/Logging.cs	66	translate	P1	FreeCompany	Free Company=公會#Addon:1933:0	公會	XivChatType display name
+22fb7895ea	Modules/Logging.cs	67	translate	P1	NoviceNetwork	Novice Network=新人頻道#Addon:4508:0	新人頻道	XivChatType display name
+b1df03d77f	Modules/Logging.cs	68	translate	P1	CustomEmote	Emotes=情感動作#Addon:1911:0	自訂情感動作	XivChatType display name
+bf1b1e1d2d	Modules/Logging.cs	69	translate	P1	StandardEmote	Emotes=情感動作#Addon:1911:0	標準情感動作	XivChatType display name
+d451416046	Modules/Logging.cs	70	translate	P1	Yell	Yell=呼喊#Addon:1931:0	呼喊	XivChatType display name
+ca5d139a75	Modules/Logging.cs	71	translate	P1	CrossParty	Cross-world Party=跨界組隊#Addon:10902:0	跨界組隊	XivChatType display name
+b5916eaef9	Modules/Logging.cs	72	translate	P1	PvPTeam	PvP Team=戰隊#Addon:4398:0	戰隊	XivChatType display name
+45c5f3c75f	Modules/Logging.cs	73	translate	P1	CrossLinkShell1	Cross-world Linkshell [1]=跨界通訊貝1#Addon:4397:0	跨界通訊貝1	XivChatType display name
+6aa268e591	Modules/Logging.cs	74	translate	P1	Echo	Echo=默語#Addon:1912:0	默語	XivChatType display name
+68e8e5e3bd	Modules/Logging.cs	75	translate	P1	SystemError		系統錯誤	XivChatType display name
+a82ae727d6	Modules/Logging.cs	76	translate	P1	SystemMessage	System Messages=系統資訊#Addon:1913:0	系統資訊	XivChatType display name
+6bfaef9a25	Modules/Logging.cs	77	translate	P1	GatheringSystemMessage	Gathering System Messages=採集系統資訊#Addon:1915:0	採集系統資訊	XivChatType display name
+3a721fe9eb	Modules/Logging.cs	78	translate	P1	ErrorMessage	Error Messages=錯誤資訊#Addon:1916:0	錯誤資訊	XivChatType display name
+685a9cbe91	Modules/Logging.cs	79	translate	P1	NPCDialogue	NPC Dialogue=NPC角色對話#Addon:1917:0	NPC角色對話	XivChatType display name
+2ad2f51221	Modules/Logging.cs	80	translate	P1	NPCDialogueAnnouncements	NPC Dialogue=NPC角色對話#Addon:1917:0	NPC角色對話公告	XivChatType display name
+69fe25aeeb	Modules/Logging.cs	81	translate	P1	RetainerSale	Retainer=僱員#Addon:532:0	僱員販售	XivChatType display name
+f9b83d63bb	Modules/Logging.cs	82	translate	P1	CrossLinkShell2	Cross-world Linkshell [2]=跨界通訊貝2#Addon:8390:0	跨界通訊貝2	XivChatType display name
+14341faaf9	Modules/Logging.cs	83	translate	P1	CrossLinkShell3	Cross-world Linkshell [3]=跨界通訊貝3#Addon:8391:0	跨界通訊貝3	XivChatType display name
+6e74d86b65	Modules/Logging.cs	84	translate	P1	CrossLinkShell4	Cross-world Linkshell [4]=跨界通訊貝4#Addon:8392:0	跨界通訊貝4	XivChatType display name
+8be757b271	Modules/Logging.cs	85	translate	P1	CrossLinkShell5	Cross-world Linkshell [5]=跨界通訊貝5#Addon:8393:0	跨界通訊貝5	XivChatType display name
+b3b7f6a4d5	Modules/Logging.cs	86	translate	P1	CrossLinkShell6	Cross-world Linkshell [6]=跨界通訊貝6#Addon:8394:0	跨界通訊貝6	XivChatType display name
+b2505648eb	Modules/Logging.cs	87	translate	P1	CrossLinkShell7	Cross-world Linkshell [7]=跨界通訊貝7#Addon:8395:0	跨界通訊貝7	XivChatType display name
+c568f42e4d	Modules/Logging.cs	88	translate	P1	CrossLinkShell8	Cross-world Linkshell [8]=跨界通訊貝8#Addon:8396:0	跨界通訊貝8	XivChatType display name
 a228299b69	Modules/Modules.cs	31	log	-	Loaded module: {0}			
 c4bd5d6bc1	Modules/Modules.cs	35	log	-	Failed loading module: {0}\n{1}			
 a079626cf8	Modules/Modules.cs	60	log	-	Enabled module: {0}			
@@ -74,7 +116,7 @@ eb60a2f95e	Modules/StatusPrediction.cs	444	translate	P1	Mostly removes the effec
 8f7eeda45b	Modules/StatusPrediction.cs	445	translate	P1	\nWarning: Can easily desync with extremely high lag and slidecasting too early.	desync=不同步#glossary;slidecasting=滑步詠唱#glossary	\n警告：在延遲極高且過早滑步詠唱時容易發生不同步。	glossary: slidecasting=滑步詠唱; glossary: desync=不同步
 f7620094b1	NoClippy.cs	34	translate	P0	Failed to load!		載入失敗！	
 1d62c9c24b	NoClippy.cs	39	preserve	-	/noclippy			
-361dd846ad	NoClippy.cs	40	hardcoded	P0	/noclippy [on|off|toggle|dry|help] - Toggles the config window if no option is specified.		/noclippy [on|off|toggle|dry|help] - 未指定選項時切換設定視窗。	
+361dd846ad	NoClippy.cs	40	translate	P0	/noclippy [on|off|toggle|dry|help] - Toggles the config window if no option is specified.		/noclippy [on|off|toggle|dry|help] - 未指定選項時切換設定視窗。	wrapped at use: DalamudApi.cs:154
 104b9ff905	NoClippy.cs	45	preserve	-	on			
 41036a9ce3	NoClippy.cs	46	preserve	-	toggle			
 ca876b9ec2	NoClippy.cs	47	preserve	-	t			

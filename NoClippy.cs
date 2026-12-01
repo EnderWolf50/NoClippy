@@ -13,8 +13,8 @@ namespace NoClippy
         public NoClippy(IDalamudPluginInterface pluginInterface)
         {
             Plugin = this;
-            DalamudApi.Initialize(this, pluginInterface);
             Loc.Init(pluginInterface);
+            DalamudApi.Initialize(this, pluginInterface);
 
             Config = (Configuration)DalamudApi.PluginInterface.GetPluginConfig() ?? new();
             Config.Initialize();
@@ -37,7 +37,7 @@ namespace NoClippy
         }
 
         [Command("/noclippy")]
-        [HelpMessage("/noclippy [on|off|toggle|dry|help] - 未指定選項時切換設定視窗。")]
+        [HelpMessage("/noclippy [on|off|toggle|dry|help] - Toggles the config window if no option is specified.")]
         private void OnNoClippy(string command, string argument)
         {
             switch (argument)

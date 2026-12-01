@@ -151,7 +151,7 @@ public class PluginCommandManager<T> : IDisposable where T : IDalamudPlugin
 
         var commandInfo = new CommandInfo(handlerDelegate)
         {
-            HelpMessage = helpMessage?.HelpMessage ?? string.Empty,
+            HelpMessage = NoClippy.Loc.T(helpMessage?.HelpMessage ?? string.Empty),
             ShowInHelp = doNotShowInHelp == null,
         };
 
