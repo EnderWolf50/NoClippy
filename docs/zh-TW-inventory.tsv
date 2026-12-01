@@ -32,7 +32,7 @@ a8eee684b3	Modules/AnimationLock.cs	118	log	-	Cast Lock: {0} ms (+{1})
 070d7d2234	Modules/AnimationLock.cs	187	log	-	 [Alexander: {0} ms]			
 18bdb06a13	Modules/AnimationLock.cs	190	log	-	 || Lock: {0} > {1} ({2:+0;-#}) ms			
 4fb59fd9a6	Modules/AnimationLock.cs	192	log	-	 || Packets: {0}			
-4d4f923af5	Modules/AnimationLock.cs	196	translate	P0	Error in AnimationLock Module		AnimationLock 模組發生錯誤	
+4d4f923af5	Modules/AnimationLock.cs	196	translate	P0	Error in AnimationLock Module		硬直模組發生錯誤	
 2d4c9ae047	Modules/AnimationLock.cs	224	translate	P1	Enable Animation Lock Reduction	animation lock=硬直#glossary	啟用硬直縮減	glossary: animation lock=硬直
 23bddee89b	Modules/AnimationLock.cs	226	translate	P1	Modifies the way the game handles animation lock,	!the Game=遊戲開始#Action:8961:0;animation lock=硬直#glossary	修改遊戲處理硬直的方式，	glossary: animation lock=硬直
 a28333d002	Modules/AnimationLock.cs	227	translate	P1	\ncausing it to simulate 10 ms ping.	ping=Ping#glossary	\n使其模擬 10 ms 的 Ping。	glossary: ping=Ping

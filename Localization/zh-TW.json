@@ -28,7 +28,7 @@
   "Enable Logging": "啟用記錄",
   "Enable Stats Logging": "啟用統計記錄",
   "Enabled animation lock compensation!": "已啟用硬直補償！",
-  "Error in AnimationLock Module": "AnimationLock 模組發生錯誤",
+  "Error in AnimationLock Module": "硬直模組發生錯誤",
   "ErrorMessage": "錯誤資訊",
   "Experimental prediction settings.": "實驗性預測設定。",
   "Failed to load!": "載入失敗！",
